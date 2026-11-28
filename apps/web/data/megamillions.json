@@ -1,6 +1,6 @@
 {
   "game": "megamillions",
-  "generated_at": "2026-11-27T20:24:29.764Z",
+  "generated_at": "2026-11-28T19:13:48.765Z",
   "rows": [
     {
       "draw_date": "2002-05-21",
@@ -19030,6 +19030,16 @@
       "n4": 45,
       "n5": 62,
       "powerball": 16,
+      "multiplier": 1
+    },
+    {
+      "draw_date": "2026-11-27",
+      "n1": 8,
+      "n2": 16,
+      "n3": 18,
+      "n4": 33,
+      "n5": 48,
+      "powerball": 19,
       "multiplier": 1
     }
   ]
