@@ -1,6 +1,6 @@
 {
   "game": "powerball",
-  "generated_at": "2026-12-26T17:02:48.792Z",
+  "generated_at": "2026-12-27T17:34:36.049Z",
   "rows": [
     {
       "draw_date": "2010-02-03",
@@ -18690,6 +18690,16 @@
       "n4": 55,
       "n5": 64,
       "powerball": 19,
+      "multiplier": 2
+    },
+    {
+      "draw_date": "2026-12-26",
+      "n1": 27,
+      "n2": 40,
+      "n3": 52,
+      "n4": 65,
+      "n5": 66,
+      "powerball": 3,
       "multiplier": 2
     }
   ]
